@@ -1,16 +1,24 @@
-## Hi there 👋
+## hey there 👋 i'm Divya
 
-<!--
-**diviya28/diviya28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 i'm a student who’s learning, building, and slowly leveling up in tech  
+🧠 interested in **machine learning, data science, and mental health tech**  
+💻 i enjoy solving problems, understanding logic, and turning ideas into projects  
 
-Here are some ideas to get you started:
+### what i'm working on
+- 📊 data science & machine learning projects  
+- 🧩 problem solving (java / python)  
+- 🌐 streamlit apps & dashboards  
+- 🧠 projects related to mental health & wellbeing  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### tech i use
+- languages: **java, python**
+- tools: **git, github, vscode**
+- concepts: **ml basics, data analysis, algorithms**
+
+### how i learn
+- breaking problems step by step  
+- focusing on understanding over speed  
+- choosing consistency over perfection  
+
+✨ still learning. still building. still showing up.
+
